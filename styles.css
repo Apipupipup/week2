@@ -1,0 +1,14 @@
+body{
+    background-color:bisque
+}
+h1{
+    color :rgb(47, 122, 227);
+}
+h2{
+    color :rgb(86, 86, 86);
+    background-color:rgb(221, 210, 195);
+    width: 200px
+}
+button{
+    color: rgb(88, 168, 106);
+}
